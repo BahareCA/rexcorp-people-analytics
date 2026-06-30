@@ -1,0 +1,5 @@
+# RexCorp People Analytics — dependencies
+# More are added phase by phase (Faker for Step 2, scikit-learn/SHAP for the Bonus, etc).
+
+# Phase 1, Step 1 — warehouse build
+duckdb>=1.0
